@@ -76,4 +76,6 @@ Use fictional sample data in screenshots. If the project was made for or with an
 
 Developed by Mickoryn
 
+© 2026 Mickoryn. All rights reserved.
+
 ClassTrack — Student Class Attendance Management System
